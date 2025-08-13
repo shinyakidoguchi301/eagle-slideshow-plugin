@@ -1,0 +1,94 @@
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+.slide-in {
+    animation: slideIn 0.8s ease-in-out;
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+.zoom-in {
+    animation: zoomIn 0.8s ease-in-out;
+}
+
+@keyframes kenburns {
+    0% { transform: scale(1) translate(0, 0); }
+    100% { transform: scale(1.2) translate(-10px, -10px); }
+}
+.kenburns {
+    animation: kenburns 10s ease-in-out forwards;
+}
+
+@keyframes glitch {
+    0% { clip-path: inset(10% 0 90% 0); }
+    20% { clip-path: inset(20% 0 80% 0); }
+    40% { clip-path: inset(30% 0 70% 0); }
+    60% { clip-path: inset(40% 0 60% 0); }
+    80% { clip-path: inset(50% 0 50% 0); }
+    100% { clip-path: inset(0 0 0 0); }
+}
+.glitch {
+    animation: glitch 0.5s steps(2, end) infinite;
+}
+
+.crossfade {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.tilt3d {
+    transition: transform 0.3s ease;
+    transform-style: preserve-3d;
+}
+
+.parallax {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    will-change: transform;
+}
+
+/* === 優雅な女性風アニメーション === */
+@keyframes poyopoyoSoft {
+  0%   { transform: translate(-50%, -50%) scale(1.002) rotate(0deg) translateY(0px); }
+  5%   { transform: translate(-50%, -50%) scale(1.0025) rotate(0.01deg) translateY(0.3px); }
+  10%  { transform: translate(-50%, -50%) scale(1.003) rotate(0.02deg) translateY(0.6px); }
+  15%  { transform: translate(-50%, -50%) scale(1.0035) rotate(0.04deg) translateY(0.9px); }
+  20%  { transform: translate(-50%, -50%) scale(1.004) rotate(0.06deg) translateY(1.2px); }
+  25%  { transform: translate(-50%, -50%) scale(1.0045) rotate(0.08deg) translateY(1.5px); }
+  30%  { transform: translate(-50%, -50%) scale(1.004) rotate(0.06deg) translateY(1.2px); }
+  35%  { transform: translate(-50%, -50%) scale(1.0035) rotate(0.04deg) translateY(0.9px); }
+  40%  { transform: translate(-50%, -50%) scale(1.003) rotate(0.02deg) translateY(0.6px); }
+  45%  { transform: translate(-50%, -50%) scale(1.0025) rotate(0.01deg) translateY(0.3px); }
+  50%  { transform: translate(-50%, -50%) scale(1.002) rotate(0deg) translateY(0px); }
+  55%  { transform: translate(-50%, -50%) scale(1.0015) rotate(-0.01deg) translateY(-0.3px); }
+  60%  { transform: translate(-50%, -50%) scale(1.001) rotate(-0.02deg) translateY(-0.6px); }
+  65%  { transform: translate(-50%, -50%) scale(1.0005) rotate(-0.04deg) translateY(-0.9px); }
+  70%  { transform: translate(-50%, -50%) scale(1.0002) rotate(-0.06deg) translateY(-1.2px); }
+  75%  { transform: translate(-50%, -50%) scale(1.0001) rotate(-0.08deg) translateY(-1.5px); }
+  80%  { transform: translate(-50%, -50%) scale(1.0002) rotate(-0.06deg) translateY(-1.2px); }
+  85%  { transform: translate(-50%, -50%) scale(1.0005) rotate(-0.04deg) translateY(-0.9px); }
+  90%  { transform: translate(-50%, -50%) scale(1.001) rotate(-0.02deg) translateY(-0.6px); }
+  95%  { transform: translate(-50%, -50%) scale(1.0015) rotate(-0.01deg) translateY(-0.3px); }
+  100% { transform: translate(-50%, -50%) scale(1.002) rotate(0deg) translateY(0px); }
+}
+
+.elegant-motion {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transform-origin: center 80%;
+  animation: poyopoyoSoft 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* === Hover Visibility === */

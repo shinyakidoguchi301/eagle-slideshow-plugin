@@ -1,0 +1,15 @@
+{
+  "id": "eg-slideshow-ver01",
+  "version": "1.0.0",
+  "platform": "all",
+  "arch": "all",
+  "name": "eagle-slideshow-plugin",
+  "logo": "assets/logo.png",
+  "keywords": [],
+  "devTools": false,
+  "main": {
+    "url": "index.html",
+    "frame": false,
+    "backgroundColor": "#67DFC7"
+  }
+}

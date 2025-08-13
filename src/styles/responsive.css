@@ -1,0 +1,10 @@
+@media (max-width: 768px) {
+    #slideshow {
+        height: 100vh;
+    }
+
+    #slideshow-image {
+        max-width: 100%;
+        max-height: 100%;
+    }
+}

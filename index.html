@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Eagle スライドショープラグイン</title>
+    <link rel="stylesheet" href="./src/styles/layout.css">
+</head>
+
+<body>
+    <div id="slideshow">
+        <img id="slideshow-image" src="" alt="スライド">
+
+        <button id="prev-button">←</button>
+        <button id="next-button">→</button>
+        <button id="play-pause-button"><img src="./assets/icons/play.svg" class="icon" alt="再生"></button>
+        <button id="close-button">✖</button>
+
+        <div id="icon-container">
+            <div id="rating">
+                <span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span>
+            </div>
+            <button id="music-button"><img src="./assets/icons/music.svg" class="icon" alt="音楽再生"></button>
+            <audio id="background-music" src="./assets/audio/BGM.mp3" loop></audio>
+
+            <div id="animation-menu-wrapper">
+                <button id="animation-icon-button"><img src="./assets/icons/film.svg" class="icon"
+                        alt="アニメーション選択"></button>
+                <div id="animation-menu-container">
+                    <div id="animation-checkbox-group">
+                        <label><input type="checkbox" value="fade-in"> フェード</label>
+                        <label><input type="checkbox" value="slide-in"> スライド</label>
+                        <label><input type="checkbox" value="zoom-in"> ズーム</label>
+                        <label><input type="checkbox" value="kenburns"> ケンバーンズ</label>
+                        <label><input type="checkbox" value="parallax"> パララックス <span class="exclusive">排他</span></label>
+                        <label><input type="checkbox" value="tilt3d"> 3Dチルト <span class="exclusive">排他</span></label>
+                        <label><input type="checkbox" value="scroll-sync"> スクロール連動 <span
+                                class="exclusive">排他</span></label>
+                        <label><input type="checkbox" value="svg-mask"> SVGマスク</label>
+                        <label><input type="checkbox" value="cinemagraph"> シネマグラフ <span
+                                class="exclusive">排他</span></label>
+                        <label><input type="checkbox" value="crossfade"> クロスフェード <span
+                                class="exclusive">排他</span></label>
+                        <label><input type="checkbox" value="elegant-motion"> 優雅な動き</label>
+                        <label><input type="checkbox" value="particles"> 粒子</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="./js/plugin.js"></script>
+</body>
+
+</html>

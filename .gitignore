@@ -1,0 +1,6 @@
+# Byte-compiled / optimized / DLL files
+
+/BU
+config.json
+.env
+generate_style_tree.py
